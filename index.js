@@ -1,5 +1,4 @@
-import dotenv from 'dotenv';
-dotenv.config();
+import 'dotenv/config';
 import { spawn } from 'child_process';
 import clipboard from 'clipboardy';
 import * as readline from 'readline';
